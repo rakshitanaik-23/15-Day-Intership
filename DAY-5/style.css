@@ -1,0 +1,24 @@
+h2{
+    color:rgb(0, 255, 13);background-color:rgb(165, 42, 46)
+}
+
+     #one{
+        color:salmon;
+     }
+     #demo{
+        color:skyblue;
+     }
+     .result{
+        color:seagreen;
+     }
+     h2:hover{
+        color:blue;
+     }
+     h4{
+        border: 2px solid black;
+        width: 200px;
+        padding: 50px;
+        margin-left:500px;
+        margin-top: 50%;
+     }
+     

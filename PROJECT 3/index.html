@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rakshita | Software Developer</title>
+
+    <meta name="description" content="Software Developer at Ramaiah Academy">
+    <meta name="keywords" content="web developer, react, developer, full stack">
+
+    <!-- Open Graph for WhatsApp, Facebook, LinkedIn -->
+    <meta property="og:title" content="Rakshita | Software Developer">
+    <meta property="og:description" content="Check out my portfolio and projects">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rakshita | Software Developer">
+    <meta name="twitter:description" content="Check out my portfolio and projects">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon"
+          href="https://www.google.com/favicon.ico"
+          type="image/x-icon">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER + NAVIGATION -->
+    <header class="site-header">
+        <nav class="navbar">
+
+            <div class="logo">RN</div>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle">
+                🌞
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="hero">
+
+            <h1 class="hero-title">Hi, I'm Rakshita</h1>
+
+            <p class="tagline">
+                I build beautiful, fast, accessible websites
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    View My Work
+                </a>
+
+                <a href="#contact" class="btn btn-secondary">
+                    Contact Me
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+
+            <h2>About Me</h2>
+
+            <div class="about-content">
+
+                <figure class="profile-figure">
+
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/008/123/692/small_2x/initial-r-monogram-letter-alphabet-with-chiropractic-spine-logo-spinal-care-icon-font-emblem-free-vector.jpg"
+                         alt="Rakshita profile picture" height="200" width="200">
+
+                    <figcaption>
+                        Rakshita - Web Developer
+                    </figcaption>
+
+                </figure>
+
+                <div class="about-text">
+                    <p>
+                         I am a creative web developer focused on building modern,
+                         responsive, and user-friendly web applications.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section class="skills-section" id="skills">
+
+            <h2>Skills</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-item">HTML</div>
+                <div class="skill-item">CSS</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">React</div>
+                <div class="skill-item">Python</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="project-section" id="projects">
+
+            <h2>My Projects</h2>
+
+            <div class="project-grid">
+
+                <!-- Project 1 -->
+                <article class="project-card">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRht-bQ4c0G_wXomKlCYQ4NP3H-mpxtgabJmGxYiuHfog&s=10"
+                         alt="Weather App" Height="200" width="200">
+
+                    <h3>Weather App</h3>
+
+                    <p>
+                        Real-time weather dashboard
+                    </p>
+
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">API</span>
+                    </div>
+
+                    <a href="#" class="button">Live Demo</a>
+                    <a href="#" class="button">GitHub</a>
+
+                </article>
+
+
+                <!-- Project 2 -->
+                
+<article class="project-card">
+
+    <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiLZO9p6Qd5ae6dAUTd9oT3VaGce3UvTd2EQPK_H8fLQ&s"
+        alt="Smart Calculator"
+    >
+
+    <h3>Smart Calculator</h3>
+
+    <p>
+        Smart calculator with advanced features
+    </p>
+
+    <div class="project-tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+    </div>
+
+    <a href="#" class="button">Live Demo</a>
+    <a href="#" class="button">GitHub</a>
+
+</article>
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section">
+
+            <h2>Get In Touch</h2>
+
+            <form action="" id="contact-form">
+
+                <div class="form-group">
+
+                    <label for="name">Name</label>
+
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">Email</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">Message</label>
+
+                    <textarea name="message"
+                              id="message"
+                              required
+                              rows="5"></textarea>
+
+                </div>
+
+
+                <button id="submit" type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy;
+            <span class="footer-year"></span>
+            Rakshita | Built with HTML
+        </p>
+
+        <nav id="footer">
+
+            <a href="https://github.com/rakshitanaik-23"
+               target="_blank">
+                GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/rakshita-naik-4b74b23a4/"
+               target="_blank">
+                LinkedIn
+            </a>
+
+        </nav>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="./script.js"></script>
+
+</body>
+</html>
